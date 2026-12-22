@@ -25,7 +25,7 @@ for (let i = 0; i < str.length; i++) {
 })
 
 
-test ('Program pallindrome through inbulit function', async () => {
+test ('Program pallindrome through inbulit function test 2212 at 1650', async () => {
 let str = "madam";
 let reversedStr = str.split('').reverse().join('');
 
