@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test ('Program duplicate test', async () => {
+test ('Program duplicate test ', async () => {
     let str = "programmingg";
     let visited: boolean[] = [];
 
