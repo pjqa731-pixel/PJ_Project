@@ -1,0 +1,26 @@
+{
+  "name": "newproject1612",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:bdd": "cucumber-js --config cucumber.cjs",
+    "test:bdd:login": "cucumber-js --config cucumber.cjs --name \"Login\"",
+    "report": "mchr",
+    "test:bdd:report": "npm run test:bdd && npm run report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "multiple-cucumber-html-reporter": "^4.7.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

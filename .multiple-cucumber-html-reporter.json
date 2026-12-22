@@ -1,0 +1,9 @@
+{
+    "jsonDir": "./reports",
+    "reportPath": "./reports/html-report",
+    "pageTitle": "OrangeHRM Automation Report",
+    "reportName": "OrangeHRM BDD Test Results",
+    "displayDuration": true,
+    "humanReadableDuration": true,
+    "displayReportTime": true
+}
