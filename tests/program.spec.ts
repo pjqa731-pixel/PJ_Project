@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test ('Program duplicate test ', async () => {
-    let str = "programmingging";
+    let str = "programmingg";
     let visited: boolean[] = [];
 
 for (let i = 0; i < str.length; i++) {
